@@ -1,0 +1,9 @@
+work_item,department,times_per_month,minutes_each_time,cost_per_hour,mistake_pct,cost_per_mistake,hands_free_pct,rule_clarity_1to5,data_quality_1to5,steadiness_1to5,damage_1to5,setup_cost,monthly_fees,monthly_care_hours,evidence
+SAMPLE Enter shop orders in billing,Operations,400,9,20,3,25,85,5,4,5,2,3000,40,3,Clocked 20 cases
+SAMPLE Route incoming enquiries,Sales,250,6,22,8,30,90,4,4,4,2,1800,30,2,Clocked 15 cases
+SAMPLE Send clients a weekly update,Projects,120,20,25,2,15,60,3,3,4,3,3500,35,3,Two-week diary
+SAMPLE Read supplier bills,Finance,180,7,24,4,40,70,4,4,4,3,4000,60,4,Clocked 20 cases
+SAMPLE Site chatbot,Marketing,90,5,18,1,10,50,3,2,3,3,5000,80,4,Guess only
+SAMPLE Prepare the board pack,Finance,1,360,30,10,100,50,4,3,4,2,3000,20,2,One-month diary
+SAMPLE Book site visits,Operations,160,12,20,6,35,70,3,4,2,2,3200,40,3,Clocked 10 cases
+SAMPLE Sign off larger refunds,Finance,25,15,30,2,200,80,2,4,4,5,2500,25,2,Conversation only
